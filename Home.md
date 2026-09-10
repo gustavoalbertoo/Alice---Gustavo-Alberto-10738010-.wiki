@@ -19,3 +19,6 @@ https://github.com/gustavoalbertoo/Alice---Gustavo-Alberto-10738010-/blob/main/T
 
 # 4) Link para o video com a explicação dos conceitos apreendidos de Orientação aObjetos por meio da Animação Alice
 
+https://www.youtube.com/watch?v=Xbqd0L-d-d4
+
+
