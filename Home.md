@@ -17,7 +17,7 @@ A implementação do projeto será realizada no Alice 3, tendo como base o story
 4. Após o encontro, Giovani falará ao robô a instrução para pegar uma caixa. A partir desse comando, o robô deverá executar uma sequência de ações, aproximando-se da caixa, interagindo com ela e deslocando-se em direção à mesa. A interação será planejada de forma propositalmente equivocada para produzir o efeito humorístico da história, que é: ao invés de simplesmente pegar a caixa, o robô interpretará a instrução de maneira inadequada e subirá na mesa carregando a caixa consigo. Em seguida, Giovani fara uma movimentação com o braço de desapontado, dizendo que o robô é burro.
 
 ### 2.2
-<img width="1200" height="850" alt="diagrama_classes_reconstruido" src="https://github.com/user-attachments/assets/f606c5a5-3815-44a4-bb3c-1e043e9d353a" />
+<img width="1200" height="650" alt="diagrama_classes_reconstruido" src="https://github.com/user-attachments/assets/f606c5a5-3815-44a4-bb3c-1e043e9d353a" />
 
 
 # 3) Link para o Arquivo do projeto do Alice
